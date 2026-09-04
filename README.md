@@ -71,8 +71,9 @@ Acesse http://localhost:3000.
 
 ## Módulos
 
-- **Tarefas** (`/tarefas`): quadro de pendências (Pendente / Em andamento / Concluída), com prazo, categoria e responsável.
-- **Financeiro** (`/financeiro`): contas a pagar e a receber, com status (pendente, pago, atrasado, cancelado) e totais.
+- **Tarefas** (`/tarefas`): quadro de pendências (Pendente / Em andamento / Concluída), com prazo, categoria e responsáveis (pode marcar mais de uma pessoa por tarefa).
+- **Financeiro** (`/financeiro`): contas a pagar e a receber, com status (pendente, pago, atrasado, cancelado), totais e responsável (opcional) pelo pagamento.
+- **Cobranças recorrentes** (`/financeiro/recorrentes`): cadastre uma cobrança que se repete todo mês (ex: mensalidade), atribuída a todas as integrantes ativas ou a uma específica — o sistema gera o lançamento no financeiro automaticamente, um por integrante, todo mês.
 - **Atletas** (`/atletas`): cadastro do time — nome, OAB/UF, CPF, contato, tamanho de uniforme e controle do atestado médico de aptidão física.
 - **Documentos** (`/documentos`): upload e download de regimento interno do time e regulamentos de competições.
 - **Painel** (`/dashboard`): resumo com próximas tarefas, vencimentos financeiros e pendências de atestado médico.
